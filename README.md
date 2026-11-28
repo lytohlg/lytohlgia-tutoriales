@@ -62,6 +62,7 @@ paso, escrito para que lo siga alguien que empieza de cero.
 | 2026-11-29 | [Plotly: tu CSV en un gráfico interactivo que se abre en el navegador](https://www.youtube.com/watch?v=LVpNJc6kz5k) | [`videos/plotly-csv-interactivo`](videos/plotly-csv-interactivo) | no |
 | 2026-11-30 | [Un panel que vigila tu red doméstica (Vantage)](https://www.youtube.com/watch?v=fv-ANi5DAWM) | [`videos/vantage-panel-homelab`](videos/vantage-panel-homelab) | no |
 | 2026-12-01 | [Deja de escribir SQL a mano con SQLAlchemy](https://www.youtube.com/watch?v=P6KEOA8qOPI) | [`videos/sqlalchemy-orm-python`](videos/sqlalchemy-orm-python) | no |
+| 2026-12-02 | [Cómo automatizar tus facturas con Odoo y Python](https://www.youtube.com/watch?v=iCtCnvLXVgc) | [`videos/odoo-facturas-desde-python`](videos/odoo-facturas-desde-python) | no |
 
 <!-- INDICE:FIN -->
 
