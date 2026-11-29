@@ -65,6 +65,7 @@ paso, escrito para que lo siga alguien que empieza de cero.
 | 2026-12-02 | [Cómo automatizar tus facturas con Odoo y Python](https://www.youtube.com/watch?v=iCtCnvLXVgc) | [`videos/odoo-facturas-desde-python`](videos/odoo-facturas-desde-python) | no |
 | 2026-12-03 | [Una clave de API para todos mis agentes, y ninguno la ve (treg)](https://www.youtube.com/watch?v=U-kgBHZEXDY) | [`videos/treg-claves-agentes`](videos/treg-claves-agentes) | no |
 | 2026-12-04 | [Leer y editar tu proyecto de DaVinci Resolve sin abrirlo (davinci-resolve-mcp)](https://www.youtube.com/watch?v=wXubVJyZzFI) | [`videos/davinci-resolve-sin-abrirlo`](videos/davinci-resolve-sin-abrirlo) | no |
+| 2026-12-05 | [Tu script no avisa cuando escribes mal una opción: Typer lo rechaza por ti](https://www.youtube.com/watch?v=l-C6PFP4w_I) | [`videos/cli-de-gastos-sin-categorias-fantasma`](videos/cli-de-gastos-sin-categorias-fantasma) | no |
 
 <!-- INDICE:FIN -->
 
