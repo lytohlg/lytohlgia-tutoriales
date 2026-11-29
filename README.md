@@ -63,6 +63,7 @@ paso, escrito para que lo siga alguien que empieza de cero.
 | 2026-11-30 | [Un panel que vigila tu red doméstica (Vantage)](https://www.youtube.com/watch?v=fv-ANi5DAWM) | [`videos/vantage-panel-homelab`](videos/vantage-panel-homelab) | no |
 | 2026-12-01 | [Deja de escribir SQL a mano con SQLAlchemy](https://www.youtube.com/watch?v=P6KEOA8qOPI) | [`videos/sqlalchemy-orm-python`](videos/sqlalchemy-orm-python) | no |
 | 2026-12-02 | [Cómo automatizar tus facturas con Odoo y Python](https://www.youtube.com/watch?v=iCtCnvLXVgc) | [`videos/odoo-facturas-desde-python`](videos/odoo-facturas-desde-python) | no |
+| 2026-12-03 | [Una clave de API para todos mis agentes, y ninguno la ve (treg)](https://www.youtube.com/watch?v=U-kgBHZEXDY) | [`videos/treg-claves-agentes`](videos/treg-claves-agentes) | no |
 
 <!-- INDICE:FIN -->
 
