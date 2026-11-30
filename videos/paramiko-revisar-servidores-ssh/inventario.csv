@@ -1,0 +1,6 @@
+host,servicio,puerto,responsable
+srv-1,nginx,80,equipo-web
+srv-2,postgres,5432,datos
+srv-3,redis,6379,datos
+srv-4,backup,22,infra
+srv-5,metrics,9090,infra
