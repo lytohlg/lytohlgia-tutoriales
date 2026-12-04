@@ -67,6 +67,7 @@ paso, escrito para que lo siga alguien que empieza de cero.
 | 2026-12-03 | [Una clave de API para todos mis agentes, y ninguno la ve (treg)](https://www.youtube.com/watch?v=U-kgBHZEXDY) | [`videos/treg-claves-agentes`](videos/treg-claves-agentes) | no |
 | 2026-12-04 | [Leer y editar tu proyecto de DaVinci Resolve sin abrirlo (davinci-resolve-mcp)](https://www.youtube.com/watch?v=wXubVJyZzFI) | [`videos/davinci-resolve-sin-abrirlo`](videos/davinci-resolve-sin-abrirlo) | no |
 | 2026-12-05 | [Tu script no avisa cuando escribes mal una opción: Typer lo rechaza por ti](https://www.youtube.com/watch?v=l-C6PFP4w_I) | [`videos/cli-de-gastos-sin-categorias-fantasma`](videos/cli-de-gastos-sin-categorias-fantasma) | no |
+| 2026-12-07 | [Genera los QR de tu wifi y comprueba que se leen con python-qrcode](https://www.youtube.com/watch?v=ejMCar1pVIc) | [`videos/qr-codigos-que-se-leen`](videos/qr-codigos-que-se-leen) | no |
 
 <!-- INDICE:FIN -->
 

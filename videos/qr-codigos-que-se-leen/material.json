@@ -1,0 +1,8 @@
+{
+  "publicar_el": "2026-12-07",
+  "requiere_credenciales": false,
+  "slug": "qr-codigos-que-se-leen",
+  "titulo": "Genera los QR de tu wifi y comprueba que se leen con python-qrcode",
+  "version": 1,
+  "video_id": "ejMCar1pVIc"
+}
