@@ -69,6 +69,7 @@ paso, escrito para que lo siga alguien que empieza de cero.
 | 2026-12-05 | [Tu script no avisa cuando escribes mal una opción: Typer lo rechaza por ti](https://www.youtube.com/watch?v=l-C6PFP4w_I) | [`videos/cli-de-gastos-sin-categorias-fantasma`](videos/cli-de-gastos-sin-categorias-fantasma) | no |
 | 2026-12-07 | [Genera los QR de tu wifi y comprueba que se leen con python-qrcode](https://www.youtube.com/watch?v=ejMCar1pVIc) | [`videos/qr-codigos-que-se-leen`](videos/qr-codigos-que-se-leen) | no |
 | 2026-12-08 | [Tu CSV de 12.000 filas, consultado con SQL: sqlite-utils](https://www.youtube.com/watch?v=2rtB74kKqtE) | [`videos/sqlite-utils-csv-a-sql`](videos/sqlite-utils-csv-a-sql) | no |
+| 2026-12-09 | [Dale ojos a tu agente de IA con Agent Reach: GitHub, YouTube y webs sin APIs](https://www.youtube.com/watch?v=H0jlIvDGpqQ) | [`videos/agent-reach-ojos-para-tu-agente`](videos/agent-reach-ojos-para-tu-agente) | no |
 
 <!-- INDICE:FIN -->
 
