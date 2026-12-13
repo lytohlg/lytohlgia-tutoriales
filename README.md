@@ -34,7 +34,6 @@ paso, escrito para que lo siga alguien que empieza de cero.
 | 2026-10-30 | [Jinja: el mismo informe para cada cliente sin copiar y pegar](https://www.youtube.com/watch?v=i1yBBzVvcPg) | [`videos/jinja-informes-por-cliente`](videos/jinja-informes-por-cliente) | no |
 | 2026-10-31 08:30 | [ha-mcp: tu IA controla tu casa sin integraciones a mano](https://www.youtube.com/watch?v=-NEncJCkoTo) | [`videos/ha-mcp-casa-ia`](videos/ha-mcp-casa-ia) | sí |
 | 2026-11-02 | [Home Assistant: aviso automático cuando el salón pasa de 30 grados](https://www.youtube.com/watch?v=XMTYriIhrh0) | [`videos/home-assistant-automatizacion-umbral`](videos/home-assistant-automatizacion-umbral) | no |
-| 2026-11-04 | [Mira qué manda tu agente al modelo, byte a byte (llmux)](https://www.youtube.com/watch?v=Q-LwEgWqWIw) | [`videos/llmux-gateway-observabilidad`](videos/llmux-gateway-observabilidad) | no |
 | 2026-11-05 | [Airflow: un informe de ventas en cuatro pasos, sin que el ultimo corra con datos a medias](https://www.youtube.com/watch?v=G2XEShgxey4) | [`videos/airflow-informe-ventas`](videos/airflow-informe-ventas) | no |
 | 2026-11-06 | [Horizon: tu radar de noticias con IA, filtrado y puntuado (Python)](https://www.youtube.com/watch?v=NMNQecl8Gpc) | [`videos/horizon-boletin-noticias-ia`](videos/horizon-boletin-noticias-ia) | sí |
 | 2026-11-07 | [Cómo detectar el código falso que escribe una IA (Python)](https://www.youtube.com/watch?v=E8DbJUkQSGk) | [`videos/hardware-in-the-loop-gates`](videos/hardware-in-the-loop-gates) | no |
@@ -55,7 +54,6 @@ paso, escrito para que lo siga alguien que empieza de cero.
 | 2026-11-22 | [Celery: ejecuta tareas lentas sin bloquear tu web](https://www.youtube.com/watch?v=HZyUmColMeg) | [`videos/celery-trabajo-fuera-de-la-peticion`](videos/celery-trabajo-fuera-de-la-peticion) | no |
 | 2026-11-23 | [Mira qué esconde tu CSV antes de analizarlo con ydata-profiling](https://www.youtube.com/watch?v=KsDCMRImyIw) | [`videos/perfilar-antes-de-analizar`](videos/perfilar-antes-de-analizar) | no |
 | 2026-11-24 | [Automatiza 300 fotos de producto con Pillow en minutos](https://www.youtube.com/watch?v=RM3FOc9362Y) | [`videos/pillow-300-fotos-iguales`](videos/pillow-300-fotos-iguales) | no |
-| 2026-11-25 | [Tu script en un programa que corre sin Python (PyInstaller)](https://www.youtube.com/watch?v=RqYgI1li3ME) | [`videos/pyinstaller-tu-script-sin-python`](videos/pyinstaller-tu-script-sin-python) | no |
 | 2026-11-26 | [Mis tests pasaban en verde y no probaban nada: ub-mode de Uncle Bob](https://www.youtube.com/watch?v=LLV2F5kRHUg) | [`videos/ub-mode-tres-jueces`](videos/ub-mode-tres-jueces) | no |
 | 2026-11-27 | [Entrenar tu propia IA sin GPU: lo probé con MiniMind](https://www.youtube.com/watch?v=eV_vgv8yqcU) | [`videos/minimind-coste-real`](videos/minimind-coste-real) | no |
 | 2026-11-28 | [El validador dijo OK y guardó una fecha que no existe: pydantic](https://www.youtube.com/watch?v=yFYy8AAmULw) | [`videos/pydantic-dato-malo`](videos/pydantic-dato-malo) | no |
